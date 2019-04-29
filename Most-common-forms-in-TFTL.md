@@ -22,10 +22,3 @@ Most common Latin forms per time period, as recorded in the _Thesaurus Formarum 
 |rex|spiritus|morior/morio|rex|rex|
 |morior/morio|sanctus (sancio)|rex|morior/morio|morior/morio|
 |dux|-christus-|dux|dux|dux|
-
-* Most common words for Black Metal: _deus_, _mors_, _dux_, _rex_, _dominus_ (demonic invocations, _ars goetia_)
-* Most common words for Power Metal: _dominus_, _sanctus_, _deus_, _halleluia_, _liberatio_
-* 94 words more than 10 times
-* _dea_ appears once besides _deus_
-* _mundus_: originally an adjective, but here almost exclusively a noun (but _munda_ from verb, not adjective)
-* _animus_ and _anima_ together would reach the 6th place with 32 occurrences
