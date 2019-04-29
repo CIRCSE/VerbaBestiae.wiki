@@ -2,9 +2,9 @@
 |---|---|---|---|---|
 |deus|dies|deus|deus|deus|
 |dominus|homo|dominus|dominus|homo|
-||||||
-||||||
-||||||
+|homo|pater|filius|homo|uita|
+|filius|deus|homo|christus|anima|
+|christus|terra|pater|sanctus (sancio)|spiritus|
 ||||||
 ||||||
 ||||||
