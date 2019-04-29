@@ -5,14 +5,14 @@
 |homo|pater|filius|homo|uita|
 |filius|deus|homo|christus|anima|
 |christus|terra|pater|sanctus (sancio)|spiritus|
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
+|pater|uita|christus|filius|terra|
+|sanctus (sancio)|nomen|spiritus|anima|christus|
+|anima|uenio|terra|pater|mundus|
+|spiritus|filius|sancta (sancio)|spiritus|nomen|
+|uita|mors|anima|uita|sanctus (sancio)|
+|terra|anima|uita|terra|dominus|
+|dies|rex|dies|dies|pater|
+|nomen|gloria|nomen|nomen|dies|
 ||||||
 ||||||
 ||||||
