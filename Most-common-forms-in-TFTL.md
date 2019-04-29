@@ -13,17 +13,17 @@
 |terra|anima|uita|terra|dominus|
 |dies|rex|dies|dies|pater|
 |nomen|gloria|nomen|nomen|dies|
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
-||||||
+|mors|dominus|mors|mors|mors|
+|uenio|dux|uenio|gloria|filius|
+|mundus|morior/morio|mundus|mundus|uenio|
+|gloria|mundus|gloria|uenio|gloria|
+|rex|spiritus|morior/morio|rex|rex|
+|morior/morio|sanctus (sancio)|rex|morior/morio|morior/morio|
+|dux|-christus-|dux|dux|dux|
 
-* Most common words for black: deus mors dux rex dominus (demonic invocations, ars goetia)
-* Most common words for power: dominus sanctus deus halleluia liberatio
+* Most common words for Black Metal: _deus_, _mors_, _dux_, _rex_, _dominus_ (demonic invocations, _ars goetia_)
+* Most common words for Power Metal: _dominus_, _sanctus_, _deus_, _halleluia_, _liberatio_
 * 94 words more than 10 times
-* dea appears once besides deus
-* mundus: originally an adjective, but here nearly exclusively a noun (but munda from verb, not adj)
-* animus and anima together would reach the 6th place with 32 occurrences
+* _dea_ appears once besides _deus_
+* _mundus_: originally an adjective, but here almost exclusively a noun (but _munda_ from verb, not adjective)
+* _animus_ and _anima_ together would reach the 6th place with 32 occurrences
