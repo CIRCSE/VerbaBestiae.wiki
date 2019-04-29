@@ -1,3 +1,5 @@
+Most common Latin forms per time period, as recorded in the _Thesaurus Formarum Totius Latinitatis_.
+
 | Overall | Antiquity | Patristic Age | Middle Ages | Modern |
 |---|---|---|---|---|
 |deus|dies|deus|deus|deus|
